@@ -91,3 +91,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: c83635ef8c9b7486a95846695785e188, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Slot
+  FireworksParticlePrefab: {fileID: 8777452232246340797, guid: 65b382bf339df4268a636b9bd462dec2, type: 3}
+  Ui: {fileID: 0}
+  Points: 10
