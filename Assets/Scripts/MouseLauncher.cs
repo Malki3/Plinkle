@@ -8,8 +8,8 @@ public class MouseLauncher : MonoBehaviour
     
     void Update()
     {
-        if (Game.IsGameNotStarted())
-            return;
+        //if (Game.IsGameNotStarted())
+        //    return;
         
         if (Mouse.current.leftButton.wasPressedThisFrame)
         {
