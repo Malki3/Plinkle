@@ -9,15 +9,16 @@ public class MouseLauncher : MonoBehaviour
     
     void Update()
     {
-        //if (Game.IsGameNotStarted())
-        //    return;
+        if (Game.IsGameNotStarted())
+            return;
+
+        if (Ball.IsBallInPlay())
+            return;
         
         if (Mouse.current.leftButton.wasPressedThisFrame)
         {
             Launch();
         }
-
-        // launch the ball
     }
 
     private void Launch()
