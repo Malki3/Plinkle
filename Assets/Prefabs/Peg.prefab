@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: -1807915647452175284}
   m_Layer: 0
   m_Name: Peg
-  m_TagString: Untagged
+  m_TagString: Peg
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -146,3 +146,4 @@ MonoBehaviour:
   - {fileID: 21300000, guid: 97b1f48545fa4422cadb4e355e049be6, type: 3}
   - {fileID: 21300000, guid: 225ceef4d6a524e7daecf32a5f0b1dbe, type: 3}
   - {fileID: 21300000, guid: 8d79de3a22b8d47079f349554d17197d, type: 3}
+  Sounds: {fileID: 0}
